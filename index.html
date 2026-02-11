@@ -1,190 +1,32 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html>
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ПРАВИЛА | ROUNDESECK PVP</title>
-    <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&display=swap" rel="stylesheet">
-    <link rel="icon" type="image/jpg" href="logo.jpg">
-    
+    <meta http-equiv="refresh" content="0; url=https://rules.roundesceck.v6.rrocks/">
+    <title>Redirecting to Roundeseck Rules...</title>
     <style>
-        :root {
-            --primary: #ff0000;
-            --bg: #050505;
-            --card-bg: rgba(25, 25, 25, 0.8);
-            --text: #ffffff;
-            --accent: #ffcc00;
-        }
-
         body {
-            background-color: var(--bg);
-            background-image: 
-                linear-gradient(rgba(255, 0, 0, 0.05) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(255, 0, 0, 0.05) 1px, transparent 1px);
-            background-size: 50px 50px; /* Сетка на фоне как в майнкрафте */
-            color: var(--text);
-            font-family: 'Dela Gothic One', cursive;
-            margin: 0;
-            line-height: 1.4;
-        }
-
-        header {
-            padding: 80px 20px;
-            text-align: center;
-            background: radial-gradient(circle, #400000 0%, #050505 100%);
-            border-bottom: 3px solid var(--primary);
-            box-shadow: 0 0 50px rgba(255, 0, 0, 0.3);
-        }
-
-        .container {
-            max-width: 1000px;
-            margin: -50px auto 50px;
-            padding: 0 20px;
-        }
-
-        h1 { font-size: 3.5rem; text-shadow: 0 0 20px var(--primary); margin: 0; letter-spacing: 3px; }
-        
-        .section-title {
-            color: var(--accent);
-            font-size: 1.8rem;
-            margin: 60px 0 20px;
-            text-transform: uppercase;
-            display: flex;
-            align-items: center;
-        }
-
-        .section-title::after {
-            content: "";
-            flex: 1;
-            height: 2px;
-            background: linear-gradient(90deg, var(--accent), transparent);
-            margin-left: 20px;
-        }
-
-        .rule-card {
-            background: var(--card-bg);
-            backdrop-filter: blur(10px);
-            padding: 25px;
-            border-radius: 0 20px 0 20px;
-            margin-bottom: 20px;
-            border-left: 5px solid var(--primary);
-            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .rule-card:hover {
-            transform: scale(1.02) translateX(15px);
-            background: rgba(40, 0, 0, 0.6);
-            border-left-width: 15px;
-        }
-
-        .rule-text { flex: 1; }
-        .rule-text b { color: var(--primary); }
-
-        .punishment {
-            font-size: 0.7rem;
-            padding: 5px 12px;
-            border-radius: 4px;
-            margin-left: 20px;
-            font-family: sans-serif;
-            font-weight: bold;
-            letter-spacing: 1px;
-        }
-
-        .ban { background: #ff0000; color: white; box-shadow: 0 0 15px #ff0000; }
-        .mute { background: #ffcc00; color: black; }
-
-        .back-area {
-            text-align: center;
-            margin-top: 80px;
-        }
-
-        .btn-ready {
-            text-decoration: none;
-            color: white;
-            background: var(--primary);
-            padding: 20px 50px;
-            font-size: 1.5rem;
-            border-radius: 10px;
-            transition: 0.3s;
-            display: inline-block;
-            box-shadow: 0 0 30px rgba(255, 0, 0, 0.5);
-        }
-
-        .btn-ready:hover {
-            transform: translateY(-5px) rotate(-2deg);
-            background: #fff;
+            background-color: #0a0a0a;
             color: #ff0000;
-            box-shadow: 0 0 50px #fff;
+            font-family: 'Dela Gothic One', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            text-align: center;
         }
-
-        footer { padding: 50px; opacity: 0.3; text-align: center; font-family: sans-serif; }
-
-        /* Анимация появления */
-        @keyframes fadeInUp {
-            from { opacity: 0; transform: translateY(30px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-
-        .rule-card { animation: fadeInUp 0.5s ease backwards; }
-        .rule-card:nth-child(1) { animation-delay: 0.1s; }
-        .rule-card:nth-child(2) { animation-delay: 0.2s; }
-        .rule-card:nth-child(3) { animation-delay: 0.3s; }
     </style>
 </head>
 <body>
-
-<header>
-    <h1>RULES</h1>
-    <p style="color: #ffcc00; font-size: 1.2rem;">ТЫ ЗАШЕЛ НА ROUNDESECK — ИГРАЙ ПО ПРАВИЛАМ ИЛИ ВЫЛЕТАЙ</p>
-</header>
-
-<div class="container">
-    
-    <div class="section-title">01. ВЫЖИВАНИЕ</div>
-    <div class="rule-card">
-        <div class="rule-text">Использование <b>ЧИТОВ</b> и стороннего ПО (Killaura, Fly, X-ray)</div>
-        <div class="punishment ban">PERMANENT BAN</div>
-    </div>
-    <div class="rule-card">
-        <div class="rule-text">Использование <b>БАГОВ</b> и недоработок сервера</div>
-        <div class="punishment ban">BAN 7 DAYS</div>
-    </div>
-    <div class="rule-card">
-        <div class="rule-text">Попытки <b>ПОЛОЖИТЬ СЕРВЕР</b> или лаг-машины</div>
-        <div class="punishment ban">IP BAN</div>
+    <div>
+        <h1>ПЕРЕХОДИМ К ПРАВИЛАМ...</h1>
+        <p>Если загрузка не началась, <a href="https://rules.roundesceck.v6.rrocks/" style="color: white;">нажми сюда</a>.</p>
     </div>
 
-    <div class="section-title">02. БАЗАР</div>
-    <div class="rule-card">
-        <div class="rule-text">Оскорбление <b>РОДНЫХ</b> или администрации</div>
-        <div class="punishment mute">MUTE 24H</div>
-    </div>
-    <div class="rule-card">
-        <div class="rule-text"><b>РЕКЛАМА</b> других проектов в любом виде</div>
-        <div class="punishment ban">PERMANENT BAN</div>
-    </div>
-
-    <div class="section-title">03. СРАЖЕНИЯ</div>
-    <div class="rule-card">
-        <div class="rule-text"><b>COMBAT LOG</b> — лив из боя карается системой</div>
-        <div class="punishment" style="border: 1px solid #555;">AUTO-KILL</div>
-    </div>
-    <div class="rule-card">
-        <div class="rule-text">Обман при <b>ОБМЕНЕ</b> — админ не возвращает ресурсы</div>
-        <div class="punishment" style="border: 1px solid #555;">NO REFUND</div>
-    </div>
-
-    <div class="back-area">
-        <a href="index.html" class="btn-ready">Я ГОТОВ К БИТВЕ</a>
-    </div>
-</div>
-
-<footer>
-    ROUNDESECK PVP &copy; 2026 | Powered by Middlecon
-</footer>
-
+    <script>
+        // Запасной вариант редиректа через JS, если мета-тег не сработает
+        window.location.href = "https://rules.roundesceck.v6.rrocks/";
+    </script>
 </body>
 </html>
